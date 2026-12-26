@@ -1,9 +1,13 @@
+
 name: Daily Questions
 
 on:
   schedule:
-    - cron: "30 22 * * *"   # 22:30 UTC = 4:00 AM IST
-  workflow_dispatch:         # lets you run it manually from the Actions tab
+    # 12:00 AM IST = 18:30 UTC (previous day)
+    - cron: "30 18 * * *"
+
+  # Allows manual execution from GitHub Actions
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,6 +16,7 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+
     steps:
       - uses: actions/checkout@v4
 
@@ -19,7 +24,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install groq
+      - name: Install Groq
+        run: pip install groq
 
       - name: Generate questions
         env:
@@ -28,8 +34,15 @@ jobs:
 
       - name: Commit questions.json
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add questions.json
-          git diff --staged --quiet || git commit -m "Daily questions update"
-          git push
+
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Daily questions update"
+            git push
+            echo "Questions updated successfully!"
+          fi
