@@ -1,202 +1,221 @@
 [
-  {
-    "question": "Who took over as Chairman of the Defence Research and Development Organisation (DRDO) on 2 December 2026?",
-    "optionOne": "Samir V. Kamat",
-    "optionTwo": "V. Narayanan",
-    "optionThree": "G. Satheesh Reddy",
-    "optionFour": "Jagannath Nayak",
-    "correctAns": "Jagannath Nayak",
-    "explanation": "Dr Jagannath Nayak assumed charge as DRDO Chairman on 2 December 2026, following his appointment by the Appointments Committee of the Cabinet. Defence Secretary Rajesh Kumar Singh continues to hold additional charge as Secretary, Department of Defence R&D.",
-    "category": "Appointments"
-  },
-  {
-    "question": "The 'Samudra Manthan' National Offshore Exploration Scheme, approved by the Union Cabinet on 31 July 2026 with an outlay of Rs 84,084 crore, belongs to which ministry?",
-    "optionOne": "Ministry of Earth Sciences",
-    "optionTwo": "Ministry of Petroleum and Natural Gas",
-    "optionThree": "Ministry of Ports, Shipping and Waterways",
-    "optionFour": "Ministry of Coal",
-    "correctAns": "Ministry of Petroleum and Natural Gas",
-    "explanation": "Samudra Manthan is a Central Sector Scheme of the Ministry of Petroleum and Natural Gas, to be implemented up to FY 2030-31. It aims to raise domestic oil and gas reserves and production through offshore exploration.",
-    "category": "Government Schemes"
-  },
-  {
-    "question": "Sunil Kumar assumed charge as Chairman of which public sector company on 7 December 2026?",
-    "optionOne": "Oil and Natural Gas Corporation (ONGC)",
-    "optionTwo": "Oil India Limited",
-    "optionThree": "Indian Oil Corporation",
-    "optionFour": "GAIL (India) Limited",
-    "correctAns": "Oil and Natural Gas Corporation (ONGC)",
-    "explanation": "Sunil Kumar, earlier Executive Director of ONGC's Mehsana asset, took charge as ONGC Chairman on 7 December 2026 and called on Petroleum Minister Hardeep Singh Puri. His appointment runs till superannuation on 31 December 2028 and then on contract, for a combined tenure of three years.",
-    "category": "Appointments"
-  },
-  {
-    "question": "Tarun Chhabra, appointed Chairman and Managing Director of BSNL in December 2026 as the first private-sector executive to head the company, earlier led the India operations of which company?",
-    "optionOne": "Ericsson",
-    "optionTwo": "Samsung",
-    "optionThree": "Nokia",
-    "optionFour": "Huawei",
-    "correctAns": "Nokia",
-    "explanation": "Tarun Chhabra was Head of MN Market India at Nokia Solutions and Networks India. The Department of Telecommunications order dated 22 December 2026 appoints him for three years, and he will succeed Robert J Ravi.",
-    "category": "Appointments"
-  },
-  {
-    "question": "The Winter Session of Parliament 2026 commenced on which date?",
-    "optionOne": "15 December 2026",
-    "optionTwo": "21 December 2026",
-    "optionThree": "25 December 2026",
-    "optionFour": "1 December 2026",
-    "correctAns": "21 December 2026",
-    "explanation": "The Winter Session began on 21 December 2026. It followed a special sitting from 30 November to 3 December 2026, in which the delimitation and women's quota Bills were passed.",
-    "category": "Polity"
-  },
-  {
-    "question": "The Central GST (Amendment) Bill, 2026 and the Integrated GST (Amendment) Bill, 2026, introduced in the Lok Sabha on 21 December 2026, mainly aim to do what?",
-    "optionOne": "Introduce a new 40 per cent GST slab",
-    "optionTwo": "Merge CGST and SGST into a single tax",
-    "optionThree": "Abolish the GST Council",
-    "optionFour": "Decriminalise certain GST offences and ease prosecution",
-    "correctAns": "Decriminalise certain GST offences and ease prosecution",
-    "explanation": "Finance Minister Nirmala Sitharaman introduced the GST amendment Bills during the Winter Session. They aim to decriminalise specific offences, raise prosecution thresholds and clarify vague offence definitions so that genuine disputes are not treated as crimes.",
-    "category": "Polity"
-  },
-  {
-    "question": "According to a PIB update of 22 December 2026, proposals for how many postgraduate medical seats have been approved so far in seven States/UTs under Phase III of the centrally sponsored medical education scheme?",
-    "optionOne": "1,250",
-    "optionTwo": "3,100",
-    "optionThree": "2,498",
-    "optionFour": "5,000",
-    "correctAns": "2,498",
-    "explanation": "The Health Ministry told the Rajya Sabha on 22 December 2026 that 2,498 PG seats have been approved so far. Phase III targets an overall increase of 5,000 PG seats, with a cost ceiling of Rs 1.5 crore per seat, over 2025-26 to 2028-29.",
-    "category": "Government Schemes"
-  },
-  {
-    "question": "India topped the medal table at the 2026 Asian Youth Archery Championships in Sharjah for the first time, winning how many gold medals?",
-    "optionOne": "10",
-    "optionTwo": "7",
-    "optionThree": "8",
-    "optionFour": "12",
-    "correctAns": "10",
-    "explanation": "India won 19 medals, made up of 10 gold, seven silver and two bronze, and finished ahead of Chinese Taipei (18 medals, 8 gold). Its previous best was seven gold medals in 2024.",
-    "category": "Sports"
-  },
-  {
-    "question": "Which company's Vikram-I rocket became the first privately built Indian rocket to reach orbit from Indian soil, lifting off from Sriharikota on 18 July 2026?",
-    "optionOne": "Skyroot Aerospace",
-    "optionTwo": "Agnikul Cosmos",
-    "optionThree": "Pixxel",
-    "optionFour": "Dhruva Space",
-    "correctAns": "Skyroot Aerospace",
-    "explanation": "Hyderabad-based Skyroot Aerospace launched Vikram-I from the Satish Dhawan Space Centre on 18 July 2026. It placed the SCOPE and Grahaa satellites in low Earth orbit and was the first successful orbital launch by an Indian private company.",
-    "category": "ISRO"
-  },
-  {
-    "question": "Good Governance Day, observed on 25 December every year, marks the birth anniversary of which leader?",
-    "optionOne": "Madan Mohan Malaviya",
-    "optionTwo": "Chaudhary Charan Singh",
-    "optionThree": "Atal Bihari Vajpayee",
-    "optionFour": "Sardar Vallabhbhai Patel",
-    "correctAns": "Atal Bihari Vajpayee",
-    "explanation": "Good Governance Day honours former Prime Minister Atal Bihari Vajpayee, born on 25 December 1924. The government has observed it since 2014 to spread awareness of accountable administration.",
-    "category": "Important Days"
-  },
-  {
-    "question": "Andhra Pradesh Chief Minister N. Chandrababu Naidu is to relaunch the NTR Baby Kit scheme from 26 December 2026 at which place?",
-    "optionOne": "Tirupati",
-    "optionTwo": "Guntur",
-    "optionThree": "Visakhapatnam",
-    "optionFour": "Kadapa",
-    "correctAns": "Kadapa",
-    "explanation": "The NTR Baby Kit scheme is to be revived from 26 December 2026 with a launch at Kadapa. About 2.45 lakh newborns are expected to benefit every year.",
-    "category": "Andhra Pradesh"
-  },
-  {
-    "question": "The Ministry of Environment, Forest and Climate Change notified the eco-sensitive zone around the Ramgarh Vishdhari Tiger Reserve on 4 December 2026. In which state is this reserve located?",
-    "optionOne": "Madhya Pradesh",
-    "optionTwo": "Rajasthan",
-    "optionThree": "Chhattisgarh",
-    "optionFour": "Uttar Pradesh",
-    "correctAns": "Rajasthan",
-    "explanation": "Ramgarh Vishdhari Tiger Reserve is in Bundi district, Rajasthan. It was declared India's 52nd tiger reserve on 22 May 2022.",
-    "category": "Environment"
-  },
-  {
-    "question": "In December 2026, India agreed to expand the scope of its bilateral military 'Exercise Shakti' to include multi-domain operations. With which country is Exercise Shakti conducted?",
-    "optionOne": "Italy",
-    "optionTwo": "Germany",
-    "optionThree": "France",
-    "optionFour": "Spain",
-    "correctAns": "France",
-    "explanation": "Exercise Shakti is the India-France joint military exercise. The two countries agreed on 10 December 2026 to widen it to cover multi-domain operations.",
-    "category": "Defence"
-  },
-  {
-    "question": "In December 2026 the Union Home Ministry barred which group from taking part in anti-government protests in India?",
-    "optionOne": "Foreigners and OCI cardholders",
-    "optionTwo": "Central government employees",
-    "optionThree": "Students below 18 years",
-    "optionFour": "Non-Resident Indians holding Indian passports",
-    "correctAns": "Foreigners and OCI cardholders",
-    "explanation": "The Home Ministry barred foreign nationals and Overseas Citizens of India (OCIs) from participating in anti-government protests. The order was reported on 22 December 2026.",
-    "category": "National News"
-  },
-  {
-    "question": "Which team was crowned champion of the Punjab Hockey League 2026 on 6 December 2026?",
-    "optionOne": "Indian Oil Corporation",
-    "optionTwo": "Naval Tata Jamshedpur",
-    "optionThree": "Punjab Police",
-    "optionFour": "Services",
-    "correctAns": "Naval Tata Jamshedpur",
-    "explanation": "Naval Tata Jamshedpur won the Punjab Hockey League 2026 title, as reported in Sportstar's Indian sports wrap of 6 December 2026. Domestic leagues like this are a regular source of sports questions.",
-    "category": "Sports"
-  },
-  {
-    "question": "The UN climate conference COP31, which ended on 22 November 2026 without an overarching cover decision, was held in which city?",
-    "optionOne": "Baku",
-    "optionTwo": "Belem",
-    "optionThree": "Sharm El-Sheikh",
-    "optionFour": "Antalya",
-    "correctAns": "Antalya",
-    "explanation": "COP31 was held in Antalya, Turkiye, from 9 November 2026 and ran into overtime. The proposed Antalya Pact was not adopted, although decisions on just transition and adaptation were agreed.",
-    "category": "International Organizations"
-  },
-  {
-    "question": "On 17 December 2026 the UN General Assembly adopted, by 80 votes to 58 with 39 abstentions, a resolution supporting the Independent International Scientific Panel on which subject?",
-    "optionOne": "Artificial Intelligence",
-    "optionTwo": "Climate Change",
-    "optionThree": "Pandemic Preparedness",
-    "optionFour": "Outer Space",
-    "correctAns": "Artificial Intelligence",
-    "explanation": "The text supports the Independent International Scientific Panel on Artificial Intelligence and the Global Dialogue on AI Governance. It was adopted on the recommendation of the Assembly's Second Committee (Economic and Financial).",
-    "category": "United Nations"
-  },
-  {
-    "question": "On 7 December 2026 the UN General Assembly adopted a resolution reaffirming support for which UN agency, by 148 votes to 11?",
-    "optionOne": "UNHCR",
-    "optionTwo": "UNRWA",
-    "optionThree": "UNICEF",
-    "optionFour": "World Food Programme",
-    "correctAns": "UNRWA",
-    "explanation": "UNRWA is the UN agency for Palestine refugees. The resolution demanded that Israel lift restrictions on its operations and urged states to address its funding crisis.",
-    "category": "United Nations"
-  },
-  {
-    "question": "Who won the Nobel Prize in Literature in 2026, as noted in year-end literary reviews?",
-    "optionOne": "Han Kang",
-    "optionTwo": "Jon Fosse",
-    "optionThree": "Anne Carson",
-    "optionFour": "Annie Ernaux",
-    "correctAns": "Anne Carson",
-    "explanation": "Poet Anne Carson was named the 2026 Nobel laureate in Literature. She is known for fusing classical literature with modern writing traditions.",
-    "category": "Awards"
-  },
-  {
-    "question": "In December 2026 the UN General Assembly adopted a resolution on the human and ecological rehabilitation of the Semipalatinsk region, which lies in which country?",
-    "optionOne": "Uzbekistan",
-    "optionTwo": "Mongolia",
-    "optionThree": "Russia",
-    "optionFour": "Kazakhstan",
-    "correctAns": "Kazakhstan",
-    "explanation": "The resolution deals with international cooperation for the rehabilitation and economic development of the Semipalatinsk region of Kazakhstan. Kazakhstan announced its adoption on 18 December 2026.",
-    "category": "United Nations"
-  }
+    {
+        "question": "Under the RBI (Digital Payments – Customer Protection) Directions, 2026, issued on 24 December 2026, how much compensation per day must customers get when a failed digital transaction is not resolved within the prescribed turn-around time?",
+        "optionOne": "Rs 25",
+        "optionTwo": "Rs 50",
+        "optionThree": "Rs 100",
+        "optionFour": "Rs 200",
+        "correctAns": "Rs 100",
+        "explanation": "The RBI consolidated its customer-protection rules for digital payments into one set of Directions on 24 December 2026. Banks and non-banks must pay Rs 100 per day for delay beyond the turn-around time, and ATM withdrawal failures must be auto-reversed within five days.",
+        "category": "Banking"
+    },
+
+    {
+        "question": "According to provisional MoSPI data (base year 2024=100), what was India's retail inflation based on CPI in November 2026?",
+        "optionOne": "6.17%",
+        "optionTwo": "5.85%",
+        "optionThree": "6.54%",
+        "optionFour": "7.10%",
+        "correctAns": "6.17%",
+        "explanation": "CPI inflation rose to 6.17% in November 2026 from 6.09% in October, the second month above the RBI's 6% upper tolerance limit. Rural inflation was 6.74% and urban 5.46%, and food inflation was 9.04%.",
+        "category": "Economy"
+    },
+
+    {
+        "question": "The Memorandum of Arrangement on Mutual Submarine Rescue Support signed between the Indian Navy and the US Navy in December 2026 is a framework for how many years?",
+        "optionOne": "3 years",
+        "optionTwo": "5 years",
+        "optionThree": "7 years",
+        "optionFour": "10 years",
+        "correctAns": "10 years",
+        "explanation": "The US Navy said the arrangement runs for ten years. It was signed on 17 December 2026 under the Framework for the US-India Major Defence Partnership of 31 October 2025, and lets each navy use the other's submarine rescue assets.",
+        "category": "Defence"
+    },
+
+    {
+        "question": "Which DRDO laboratory completed the deep-dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea, announced on 25 December 2026?",
+        "optionOne": "Defence Research and Development Laboratory (DRDL)",
+        "optionTwo": "Naval Science and Technological Laboratory (NSTL)",
+        "optionThree": "Aeronautical Development Establishment (ADE)",
+        "optionFour": "Defence Metallurgical Research Laboratory (DMRL)",
+        "correctAns": "Naval Science and Technological Laboratory (NSTL)",
+        "explanation": "NSTL completed the three-day trials, held in December 2026. They showed autonomous navigation, guidance and control and an indigenous autopilot, and were run with NPOL, CAIR, the Indian Navy and Cochin Shipyard Limited.",
+        "category": "Science and Technology"
+    },
+
+    {
+        "question": "Prime Minister Narendra Modi is chairing the sixth National Conference of which group in Delhi on 26-27 December 2026?",
+        "optionOne": "Governors",
+        "optionTwo": "Chief Ministers",
+        "optionThree": "Directors General of Police",
+        "optionFour": "Chief Secretaries",
+        "correctAns": "Chief Secretaries",
+        "explanation": "The sixth National Conference of Chief Secretaries is a platform to strengthen Centre-State partnership. One of its key themes is 'Viksit Rajya for Viksit Bharat @2047'.",
+        "category": "National News"
+    },
+
+    {
+        "question": "PM Modi inaugurated 'The India Biennale'26', a 108-day cultural event running from 4 December 2026 to 21 March 2027, at which venue in New Delhi?",
+        "optionOne": "Red Fort",
+        "optionTwo": "Purana Qila",
+        "optionThree": "India Gate",
+        "optionFour": "Pragati Maidan",
+        "correctAns": "Purana Qila",
+        "explanation": "The Prime Minister inaugurated the event at Purana Qila on 7 December 2026. It aims to make Delhi a global hub for contemporary art, architecture and design and to promote heritage tourism.",
+        "category": "National News"
+    },
+
+    {
+        "question": "Andhra Pradesh CM N. Chandrababu Naidu launched two indigenous near-space platforms developed by which company in December 2026?",
+        "optionOne": "Red Balloon Aerospace",
+        "optionTwo": "Skyroot Aerospace",
+        "optionThree": "Agnikul Cosmos",
+        "optionFour": "Digantara",
+        "correctAns": "Red Balloon Aerospace",
+        "explanation": "Red Balloon Aerospace developed the two near-space platforms, which Naidu launched in Andhra Pradesh. The launch was part of the state's push for aerospace and advanced technology.",
+        "category": "Andhra Pradesh"
+    },
+
+    {
+        "question": "How many investment proposals, worth about Rs 1.2 lakh crore, were approved at the 25th Andhra Pradesh State Investment Promotion Board (SIPB) meeting held in Amaravati on 18 December 2026?",
+        "optionOne": "12",
+        "optionTwo": "15",
+        "optionThree": "19",
+        "optionFour": "25",
+        "correctAns": "19",
+        "explanation": "The SIPB, chaired by CM Naidu, cleared 19 proposals with an investment of about Rs 1.2 lakh crore. They are expected to create 7,926 jobs.",
+        "category": "Andhra Pradesh"
+    },
+
+    {
+        "question": "The Andhra Pradesh Cabinet meeting of 24 December 2026 approved two hyperscale data centre campuses with an investment of Rs 1,03,018 crore in which district?",
+        "optionOne": "Visakhapatnam",
+        "optionTwo": "Anakapalli",
+        "optionThree": "Kurnool",
+        "optionFour": "Nellore",
+        "correctAns": "Anakapalli",
+        "explanation": "The Cabinet chaired by CM Naidu cleared 47 agenda items. The two data centre campuses in Anakapalli district were the biggest industrial approval, based on SIPB recommendations of 18 December.",
+        "category": "Andhra Pradesh"
+    },
+
+    {
+        "question": "In the first T20I against Sri Lanka at Rajkot on 22 December 2026, Axar Patel took career-best T20I bowling figures of what?",
+        "optionOne": "3/18",
+        "optionTwo": "5/32",
+        "optionThree": "4/38",
+        "optionFour": "4/26",
+        "correctAns": "4/26",
+        "explanation": "Axar Patel took 4/26 in four overs and was Player of the Match as India won by five wickets with 21 balls to spare. India took a 1-0 lead in the three-match series.",
+        "category": "Sports"
+    },
+
+    {
+        "question": "In the ATE Passport Index (December 2026 edition), what rank did the Indian passport get among 198 ranked passports?",
+        "optionOne": "131st",
+        "optionTwo": "120th",
+        "optionThree": "144th",
+        "optionFour": "103rd",
+        "correctAns": "131st",
+        "explanation": "The Indian passport ranked 131st among 198 ranked passports, with a score of 45.67 out of 100. The index scores passports on travel access and wider life benefits such as economic conditions and digital readiness.",
+        "category": "Reports and Indexes"
+    },
+
+    {
+        "question": "How many children were conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 by President Droupadi Murmu at Vigyan Bhawan on 26 December 2026?",
+        "optionOne": "18",
+        "optionTwo": "20",
+        "optionThree": "22",
+        "optionFour": "25",
+        "correctAns": "22",
+        "explanation": "President Murmu presented the awards to 22 children from various States and Union Territories. The ceremony was held at Vigyan Bhawan, New Delhi, on 26 December 2026.",
+        "category": "Awards"
+    },
+
+    {
+        "question": "India's largest single-site, government-owned commercial data centre, a 14 MW facility built at about Rs 440 crore at Manesar in Haryana and inaugurated on 18 December 2026, belongs to which company?",
+        "optionOne": "NTPC",
+        "optionTwo": "BSNL",
+        "optionThree": "RailTel",
+        "optionFour": "POWERGRID",
+        "correctAns": "POWERGRID",
+        "explanation": "Power Minister Manohar Lal inaugurated the POWERGRID Data Centre, built through its telecom arm PowerTel. It starts with 250 racks and can be scaled up to 1,000 racks.",
+        "category": "Science and Technology"
+    },
+
+    {
+        "question": "Veer Bal Diwas, observed on 26 December, honours the sacrifice of which historical figures?",
+        "optionOne": "Sahibzadas Zorawar Singh and Fateh Singh",
+        "optionTwo": "Guru Tegh Bahadur",
+        "optionThree": "Banda Singh Bahadur",
+        "optionFour": "Bhai Mati Das",
+        "correctAns": "Sahibzadas Zorawar Singh and Fateh Singh",
+        "explanation": "Veer Bal Diwas remembers the two younger sons of Guru Gobind Singh, Sahibzadas Zorawar Singh and Fateh Singh. The Pradhan Mantri Rashtriya Bal Puraskar 2026 was presented on this day.",
+        "category": "Important Days"
+    },
+
+    {
+        "question": "According to reports from November 2026, the first uncrewed Gaganyaan mission is unlikely to be launched before which month?",
+        "optionOne": "December 2026",
+        "optionTwo": "January 2027",
+        "optionThree": "February 2027",
+        "optionFour": "June 2027",
+        "correctAns": "February 2027",
+        "explanation": "India Today reported on 20 November 2026 that the first uncrewed Gaganyaan flight was unlikely before February 2027. The ISRO Chairman said the programme is in its final phase despite the delay.",
+        "category": "ISRO"
+    },
+
+    {
+        "question": "The US and China agreed on 23 December 2026 to extend their trade truce by six months, until 10 July 2027. This truce was originally agreed in October 2025 in which city?",
+        "optionOne": "Geneva",
+        "optionTwo": "Busan",
+        "optionThree": "Singapore",
+        "optionFour": "Kuala Lumpur",
+        "correctAns": "Busan",
+        "explanation": "The Busan agreement, struck in South Korea in October 2025, was due to expire on 10 January 2027. The extension keeps tariffs capped and Chinese critical mineral supplies flowing to the US.",
+        "category": "International Relations"
+    },
+
+    {
+        "question": "In its October 2026 World Economic Outlook, the IMF projected global growth for 2026 at what level?",
+        "optionOne": "2.5%",
+        "optionTwo": "3.5%",
+        "optionThree": "3.1%",
+        "optionFour": "3.4%",
+        "correctAns": "3.1%",
+        "explanation": "The IMF projected global growth at 3.1% in 2026, up slightly from 3.0% in July and down from 3.5% in 2025. It expects growth to recover to 3.4% in 2027.",
+        "category": "International Organizations"
+    },
+
+    {
+        "question": "The IMF and World Bank Annual Meetings in October 2026, at which the World Economic Outlook was released, were held in which city?",
+        "optionOne": "Bangkok",
+        "optionTwo": "Marrakech",
+        "optionThree": "Washington, D.C.",
+        "optionFour": "Singapore",
+        "correctAns": "Bangkok",
+        "explanation": "Global economic and financial leaders gathered in Bangkok, Thailand, for the 2026 IMF and World Bank Annual Meetings. The IMF released its October 2026 World Economic Outlook around the meetings.",
+        "category": "International Organizations"
+    },
+
+    {
+        "question": "The World Bank's Global Economic Prospects projects global growth to slow to what rate in 2026, from 2.9 per cent in 2025, because of the Middle East conflict and higher energy prices?",
+        "optionOne": "2.2 per cent",
+        "optionTwo": "2.9 per cent",
+        "optionThree": "3.1 per cent",
+        "optionFour": "2.5 per cent",
+        "correctAns": "2.5 per cent",
+        "explanation": "The World Bank projects global growth at 2.5 per cent in 2026, the lowest since the COVID-19 pandemic. It expects emerging market and developing economies to slow to 3.6 per cent.",
+        "category": "International Organizations"
+    },
+
+    {
+        "question": "A US bill passed by Congress in December 2026, which President Trump said he will sign, aims to restrict the export of advanced AI chips to which country?",
+        "optionOne": "Russia",
+        "optionTwo": "China",
+        "optionThree": "Iran",
+        "optionFour": "North Korea",
+        "correctAns": "China",
+        "explanation": "The bill tightens controls on China's access to advanced US computing chips. It cleared the Senate and then the House unanimously, and Trump said he will use the discretion the bill allows to decide which chips are sold.",
+        "category": "International Relations"
+    }
 ]
