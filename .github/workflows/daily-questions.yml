@@ -1,4 +1,3 @@
-
 name: Daily Questions
 
 on:
@@ -15,7 +14,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
 
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +30,7 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python generate_questions.py
+        run: python -u generate_questions.py
 
       - name: Commit questions.json
         run: |
@@ -44,6 +43,7 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Daily questions update"
+            git pull --rebase
             git push
             echo "Questions updated successfully!"
           fi
