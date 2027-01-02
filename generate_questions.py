@@ -1,14 +1,12 @@
 import os, json, re, random, time
-import urllib.request
 from groq import Groq
 
 API_KEY = os.environ.get("GROQ_API_KEY")
 MODEL = "openai/gpt-oss-120b"
-GEMINI_KEY = os.environ.get("GEMINI_API_KEY")
-GEMINI_MODEL = "gemini-3.8-flash"     # used only to check answers
 PER_CATEGORY = 20
-BATCH = 5             # small batches = fewer mistakes, fits the token limit
-PAUSE = 35            # seconds between calls (free plan has a tokens-per-minute limit)
+CHECK_ANSWERS = False              # True = slower (15-25 min), fewer wrong answers
+BATCH = 5 if CHECK_ANSWERS else 10
+PAUSE = 35 if CHECK_ANSWERS else 22   # seconds between calls (free plan token limit)
 MAX_ROUNDS = 9        # batches tried per category before giving up
 MIN_PER_CATEGORY = 14
 OUT_FILE = "questions.json"
@@ -47,6 +45,10 @@ TOPICS = {
 client = Groq(api_key=API_KEY, max_retries=0)
 
 
+class DailyLimit(Exception):
+    pass
+
+
 def ask_json(prompt, effort, temperature):
     """One call with rate-limit handling. Returns a dict."""
     for attempt in range(4):
@@ -65,8 +67,8 @@ def ask_json(prompt, effort, temperature):
             msg = str(e)
             print(f"    call failed: {msg[:200]}")
             if "per day" in msg.lower():
-                raise SystemExit("Daily Groq limit reached. Old questions.json kept.")
-            time.sleep(65 if "429" in msg else 10)
+                raise DailyLimit
+            time.sleep(30 if "429" in msg else 5)
     return {}
 
 
@@ -100,37 +102,6 @@ Return JSON: {{"questions": [{{"id": 0, "question": "", "explanation": "",
 "correct": "", "options": ["", "", "", ""]}}]}}{extra}"""
 
 
-gemini_failures = 0
-
-
-def ask_gemini(prompt):
-    """Checks answers with Gemini. Returns None if it is unavailable."""
-    global gemini_failures
-    if not GEMINI_KEY or gemini_failures >= 3:
-        return None
-    body = {"contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"responseMimeType": "application/json"}}
-    req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
-        data=json.dumps(body).encode("utf-8"),
-        headers={"Content-Type": "application/json", "x-goog-api-key": GEMINI_KEY})
-    for attempt in range(2):
-        try:
-            with urllib.request.urlopen(req, timeout=180) as r:
-                reply = json.load(r)
-            parts = reply["candidates"][0]["content"]["parts"]
-            data = json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
-            gemini_failures = 0
-            time.sleep(15)
-            return data
-        except Exception as e:
-            print(f"    Gemini failed: {str(e)[:200]}")
-            time.sleep(40)
-    gemini_failures += 1
-    print("    checking this batch with Groq instead")
-    return None
-
-
 def verify(category, items):
     """A second call solves each question without seeing the marked answer."""
     blind = [{"id": q["id"], "question": q["question"],
@@ -141,10 +112,8 @@ is correct, data is missing or contradictory, or you are not sure.
 {json.dumps(blind, ensure_ascii=False)}
 Return JSON: {{"answers": [{{"id": 0, "answer": 1}}]}}"""
     effort = "medium" if category in ("Aptitude", "Logical Reasoning") else "low"
-    data = ask_gemini(prompt)
-    if data is None:
-        data = ask_json(prompt, effort, 0.1)
-    return {str(a.get("id")): str(a.get("answer")) for a in data.get("answers", [])}
+    data = ask_json(prompt, effort, 0.1)
+    return {str(a.get("id")): str(a.get("answer")) for a in data.get("answers", []) if isinstance(a, dict)}
 
 
 def clean(item):
@@ -174,9 +143,8 @@ def key(text):
     return re.sub(r"\W+", "", text.lower())
 
 
-def generate_category(category, old):
+def generate_category(category, old, results):
     open_slots = make_slots(category)
-    results = []
     seen = {key(q["question"]) for q in old}
     avoid = [q["question"][:90] for q in old if q.get("category") == category]
 
@@ -184,18 +152,18 @@ def generate_category(category, old):
         if not open_slots:
             break
         batch = open_slots[:BATCH]
-        effort = "medium" if category in ("Aptitude", "Logical Reasoning") else "low"
+        effort = "medium" if CHECK_ANSWERS and category != "English" else "low"
         data = ask_json(generate_prompt(category, batch, avoid), effort, 0.6)
         wanted = {str(s["id"]) for s in batch}
         items = [q for q in map(clean, data.get("questions", []))
                  if q and str(q["id"]) in wanted and key(q["question"]) not in seen]
-        answers = verify(category, items) if items else {}
+        answers = verify(category, items) if items and CHECK_ANSWERS else {}
 
         for q in items:
             choice = q["options"].index(q["correct"]) + 1
             slot = next((s for s in open_slots if str(s["id"]) == str(q["id"])), None)
-            if slot is None or answers.get(str(q["id"])) != str(choice):
-                continue          # wrong or doubtful: throw it away
+            if slot is None or (CHECK_ANSWERS and answers.get(str(q["id"])) != str(choice)):
+                continue          # bad or doubtful: throw it away
             open_slots.remove(slot)
             seen.add(key(q["question"]))
             avoid.append(q["question"][:90])
@@ -212,8 +180,7 @@ def generate_category(category, old):
         # move failed slots to the back so one hard topic does not block the rest
         failed = [s for s in batch if s in open_slots]
         open_slots = [s for s in open_slots if s not in failed] + failed
-        print(f"  [{category}] {len(results)}/{PER_CATEGORY} verified")
-    return results
+        print(f"  [{category}] {len(results)}/{PER_CATEGORY} ready")
 
 
 def main():
@@ -226,9 +193,18 @@ def main():
         old = []
 
     all_questions = []
+    new_count = 0
+    limit_hit = False
     for category in TOPICS:
         print(f"Generating {category}...")
-        got = generate_category(category, old)
+        got = []
+        if not limit_hit:
+            try:
+                generate_category(category, old, got)
+            except DailyLimit:
+                limit_hit = True
+                print("  Daily Groq limit reached. Saving what is ready.")
+        new_count += len(got)
         if len(got) < MIN_PER_CATEGORY:
             # keep yesterday's questions for this category instead of losing the whole run
             previous = [q for q in old if q.get("category") == category]
@@ -236,8 +212,8 @@ def main():
             got += previous[:PER_CATEGORY - len(got)]
         all_questions.extend(got)
 
-    if not all_questions:
-        raise SystemExit("No questions generated.")
+    if not new_count:
+        raise SystemExit("No new questions generated. Old questions.json kept.")
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(all_questions, f, ensure_ascii=False, indent=2)
     print(f"Saved {len(all_questions)} questions to {OUT_FILE}")
